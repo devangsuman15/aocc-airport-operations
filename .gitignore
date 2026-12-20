@@ -1,0 +1,8 @@
+**/.pbi/
+*.pbix
+!/AOCC_Dashboard.pbix
+__pycache__/
+*.pyc
+.DS_Store
+private/
+raw/

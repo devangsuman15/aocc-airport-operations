@@ -1,0 +1,22 @@
+// Run in DAX query view to check the whole sample.
+EVALUATE
+ROW(
+    "Departures", [Departures],
+    "On time", [On time],
+    "Delayed", [Delayed],
+    "On-time rate", [On-time rate],
+    "Average delay", [Average delay],
+    "Delay minutes", [Delay minutes],
+    "Late minutes", [Late minutes],
+    "60+ min flights", [60+ min flights],
+    "60+ min share", [60+ min share],
+    "Minutes per delay", [Minutes per delay],
+    "Active gates", [Active gates],
+    "Flights per gate", [Flights per gate],
+    "Checked passengers", [Checked passengers],
+    "Checked seats", [Checked seats],
+    "Seat load", [Seat load],
+    "Review rows", [Review rows],
+    "Delayed count", [Delayed count],
+    "Long delay count", [Long delay count]
+)

@@ -1,0 +1,17 @@
+{
+  "name": "Terminal",
+  "dataColors": [
+    "#087D77",
+    "#D87529",
+    "#2266A3",
+    "#0E263D",
+    "#68A8BE",
+    "#76508B"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0E263D",
+  "tableAccent": "#087D77",
+  "good": "#087D77",
+  "bad": "#B9512D",
+  "neutral": "#D99126"
+}
